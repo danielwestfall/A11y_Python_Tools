@@ -1,0 +1,70 @@
+# Byte-compiled Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+.env
+
+# IDE & Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+desktop.ini
+*.code-workspace
+
+# Project-specific
+.cache/
+*.log
+tmp/
+
+# Output directories
+output/
+outputs/
+results/
+temp/
+
+# Test and debug files (archived)
+_archived_*/
+test_output/
+test_output_cli/
+test_output_improved/
+test_output_pike/
+test_fixed/
+*.xlsx.bak
+*.pdf.bak
+
+# Data files (if sensitive)
+*.csv
+downloads/
+*.zip
+
+# Build directories
+build/
+dist/
+*.egg-info/
+
+# Dependencies lock files (optional)
+poetry.lock
+Pipfile.lock
+
+# OS files
+Thumbs.db
+.DS_Store
+.folder
+
+# Workspace shortcuts (Windows)
+*.lnk
+*.txt  # Avoid tracking data/list files
+
+# Keep but document
+!README.md
+!requirements.txt

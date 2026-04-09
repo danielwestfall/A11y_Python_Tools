@@ -1,0 +1,39 @@
+# PDF Accessibility & Analysis Toolkit
+# Master requirements file with all dependencies
+
+# Core PDF Processing
+pymupdf>=1.23.0
+pikepdf>=8.0.0
+pypdf>=3.15.0
+
+# Data Handling
+pandas>=1.5.0
+openpyxl>=3.10.0
+numpy>=1.23.0
+
+# Image Processing
+Pillow>=9.5.0
+
+# GUI & Web
+customtkinter>=5.0.0
+streamlit>=1.28.0
+
+# Web & Downloads
+requests>=2.31.0
+
+# HTML/XML Parsing
+beautifulsoup4>=4.12.0
+
+# ML & Embeddings (Experimental)
+transformers>=4.30.0
+torch>=2.0.0  # Optional but recommended for embeddings
+
+# Utilities
+python-dateutil>=2.8.0
+setuptools>=65.0.0
+
+# Development (Optional)
+pytest>=7.3.0
+pytest-cov>=4.1.0
+black>=23.3.0
+flake8>=6.0.0
